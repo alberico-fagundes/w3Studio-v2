@@ -11,11 +11,11 @@
 ---
 
 ## Módulo 0 — Ambiente, Postgres & Primeiro Endpoint (Steps 1–5)
-- [ ] **Step 1:** Inicializar pasta `w3Studio`, Git (`git init`), `.gitignore`, `README.md` e pastas `backend/` + `frontend/`.
-- [ ] **Step 2:** Instalar/subir **PostgreSQL 16** (nativo no Windows — ~40 MB RAM, ideal para sua máquina de 16 GB + RTX 3060!) e configurar `.env` + `.env.example`.
-- [ ] **Step 3:** Criar ambiente virtual Python em `backend/.venv`, instalar FastAPI + Uvicorn e criar `GET /api/health` + explorar `/docs`.
-- [ ] **Step 4:** Configurar **Pydantic Settings** (`backend/app/core/config.py`) lendo `DATABASE_URL` e `STUDIO_ENGINE_DIR` do `.env` sem expor segredos.
-- [ ] **Step 5:** Escrever e rodar o primeiro teste automatizado com **Pytest + TestClient**.
+- [x] **Step 1:** Inicializar pasta `w3Studio`, Git (`git init`), `.gitignore`, `README.md` e pastas `backend/` + `frontend/`.
+- [x] **Step 2:** Instalar/subir **PostgreSQL 16** (nativo no Windows — ~40 MB RAM, ideal para sua máquina de 16 GB + RTX 3060!) e configurar `.env` + `.env.example`.
+- [x] **Step 3:** Criar ambiente virtual Python em `backend/.venv`, instalar FastAPI + Uvicorn e criar `GET /api/health` + explorar `/docs`.
+- [x] **Step 4:** Configurar **Pydantic Settings** (`backend/app/core/config.py`) lendo `DATABASE_URL` e `STUDIO_ENGINE_DIR` do `.env` sem expor segredos.
+- [x] **Step 5:** Escrever e rodar o primeiro teste automatizado com **Pytest + TestClient**.
 
 ## Módulo 1 — PostgreSQL Real, SQLAlchemy 2.0 & Alembic (Steps 6–12)
 - [ ] **Step 6:** Configurar conexão SQLAlchemy 2.0 + `SessionLocal` + dependency `get_db()`.
@@ -71,7 +71,7 @@
 - [ ] **Step 44:** Botão `⬆ Upload Imagem` inline em cada cena.
 - [ ] **Step 45:** Comparador A/B (slider antes/depois + histórico de versões + Restore em 1 clique).
 - [ ] **Step 46:** Barra flutuante de Fila GPU em Tempo Real via WebSocket (progresso real + ETA + Cancelar).
-- [ ] **Step 47:** Tela de Produção Final + Sala de Exibição (`/videos`) com player cinema (9:16 e 16:9), download MP4 e folha de contatos.
+- [ ] **Step 47:** Tela de Produção Final + Central de Mídia (`/videos` — **Vídeos & Áudios**) com player cinema (9:16 e 16:9), player de áudios/vozes, download e folha de contatos + suporte ao **Modo Documentário Cinematográfico** (`cinema_historico`, `beat_sec: 8.5s`, mixagem de SFX nativo do Veo 3 em `-22 dB` e flag `subtitles: false`).
 - [ ] **Step 48:** Script 1-clique `iniciar_w3studio.bat` + revisão final + push no GitHub.
 
 ## Módulo 8 — SaaS-ready (rascunho, Steps 49–56)

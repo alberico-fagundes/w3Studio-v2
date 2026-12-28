@@ -202,4 +202,12 @@ sequenceDiagram
 3. **Avanço determinístico de seed:** incrementar `regen_count` e persistir `seed_used` a cada tentativa para nunca gerar imagens idênticas em cache.
 4. **Integridade SHA-256 keyframe ↔ animação:** armazenar `animated_source_sha256` e invalidar animações cacheadas se os pixels do keyframe mudarem (mesmo com mtime preservado).
 5. **Estabilidade Wan 2.2 multi-personagem:** sanitizar `motion_prompt` em cenas com 2+ personagens (evitar coreografia fina de dedos/mãos) e respeitar troca para `animate_priority='camera'`.
-6. **UX Essencial:** Lightbox clicável em todos os templates/chips, botão `⬆ Upload Imagem` inline por cena, Comparador A/B de versões, Sala de Exibição (`/videos`) com HTTP Range 206 e CTA imediato "▶ Assistir Vídeo" ao terminar render.
+6. **UX Essencial:** Lightbox clicável em todos os templates/chips, botão `⬆ Upload Imagem` inline por cena, Comparador A/B de versões, Sala de Exibição (`/videos` unificada **Vídeos & Áudios**) com HTTP Range 206 e CTA imediato "▶ Assistir Vídeo" ao terminar render.
+7. **Modo Documentário Cinematográfico Fotorrealista (Upgrade pós-áudio — engenharia reversa Reel histórico 35mm):**
+   - Novo estilo **`cinema_historico`** (fotorrealismo 35mm, luz difusa natural, paleta dessaturada) em `config/styles.json` gerando keyframes 100% locais via `FLUX.2 [klein]` + Cofre de Ativos (objeto-âncora fixo atravessando múltiplos cenários).
+   - Modo de ritmo **`documentario`** (`beat_sec: 8.5s` → apenas ~10–12 clipes longos para 2 min, maximizando eficiência com **Google Flow / Veo 3** ou **Kling**).
+   - **Preservação e mixagem do SFX nativo dos clipes Veo 3** (`-22 dB` por baixo da narração + trilha, em vez de descartar com `-an` no `composer.py`).
+   - Flag opcional **`subtitles: false`** por história/episódio para vídeos documentais 100% limpos (mantendo apenas a assinatura `@mondolab.tv`).
+8. **Exportador Multi-Plataforma Universal (1 episódio → todas as redes):**
+   - A partir de 1 único render pronto, gera automaticamente em `output/pacotes/<slug>/`: **`_reels_shorts_9x16.mp4`** (Instagram Reels / TikTok / YouTube Shorts / Facebook Reels), **`_youtube_16x9.mp4`** (widescreen cinematográfico sem tarjas pretas), **`_facebook_feed_4x5.mp4`** (vertical largo sem cortar legendas/MathBadges), **`thumbnail_youtube_16x9.jpg`** (`1280×720`) e **`POST_KIT.md`** (títulos, descrições, CTAs e hashtags prontos).
+   - Suporta também **produção nativa 16:9** para vídeos longos YouTube/Facebook (6–10 min em `pacing: documentario` + Gemini TTS blindado em atos).
